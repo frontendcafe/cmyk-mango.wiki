@@ -24,6 +24,10 @@ Un pull request es una solicitud para agregar cambios en el repositorio.
 - En el select compare seleccionar la rama
 - Dar click en el botón "Create pull request"
 
+### Cómo actualizar una rama?
+- Moverse a la rama que queremos actualizar con `git checkout main`
+- Bajar los últimos cambios de la rama que están en el repositorio remoto con `git pull`
+
 ## Git
 
 ...
