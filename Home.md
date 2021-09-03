@@ -3,6 +3,21 @@ Bienvenido a la wiki!
 ## Estructura del proyecto
 
 ```
+|   index.html                         # Archivo HTML de entrada
+|
++---js                                 # Lógica (archivos .js)
+|   index.js                           # Lógica de la app
+|   login.js                           # Lógica de la página de login
+|   registro.js                        # Lógica de la página de registro
+
++---css                                # Estilos CSS (archivos .css)
+|   index.js                           # Estilos de la app
+|   login.css                          # Estilos de la página de login
+|   registro.css                       # Estilos de la página de registro
+|
++---public                             # Archivos estáticos
+|   |   +---img                        # Imágenes
+|
 |   .gitignore                         # Git: Archivos y directorios ignorados por Git
 |   .prettierrc.json                   # Prettier: Configuración de formateo del código
 |   package-lock.json                  # Npm: Instantánea del árbol de dependencias
@@ -10,30 +25,6 @@ Bienvenido a la wiki!
 |   README.md                          # Documentación
 |
 +---node_modules                       # Npm: Módulos de Node.js
-|
-+---public                             # Archivos estáticos
-|   |   index.html                     # Archivo HTML de entrada
-|   |   +---img                        # Imágenes
-|   |   \---styles                     # Estilos CSS
-|   |           index.css              # Archivos principal
-|   |           fuentes.css            # Fuentes personalizadas
-|   |           variables.css          # Variables
-|
-+---src
-|   |   app.js                         # Lógica principal, configuración y constantes
-
-|   +---pages                          # Páginas, pantallas o vistas
-|   |   |---login                      # Página de login
-|   |   |   login.js                   # Lógica de la página de login
-|   |   |   login.css                  # Estilos de la página de login
-|   |
-|   +---router                         # Router
-|   |       index.js                   # Instancia del router
-|   |       rutas.js                   # Definición de las rutas
-|   |
-|   +---api                            # Comunicación con el servidor
-|   |   nombre-api.js                  # Ejemplo de módulo
-|   |   request.js                     # Función que se encarga de hacer las peticiones
 ```
 
 ## Recursos útiles
