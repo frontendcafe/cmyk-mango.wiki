@@ -31,10 +31,9 @@ Bienvenido a la wiki!
 |   |       index.js                   # Instancia del router
 |   |       rutas.js                   # Definición de las rutas
 |   |
-|   +---services                       # Servicios externos
-|   |   +---api                        # Comunicación con el servidor
-|   |   |       nombre-api.js          # Ejemplo de módulo
-|   |   peticion.ts                    # Función que se encarga de hacer las peticiones
+|   +---api                            # Comunicación con el servidor
+|   |   nombre-api.js                  # Ejemplo de módulo
+|   |   request.js                     # Función que se encarga de hacer las peticiones
 ```
 
 ## Recursos útiles
