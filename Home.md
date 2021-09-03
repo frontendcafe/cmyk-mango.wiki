@@ -13,6 +13,11 @@ Bienvenido a la wiki!
 |
 +---public                             # Archivos estáticos
 |   |   index.html                     # Archivo HTML de entrada
+|   |   +---img                        # Imágenes
+|   |   \---styles                     # Estilos CSS
+|   |           index.css              # Archivos principal
+|   |           fuentes.css            # Fuentes personalizadas
+|   |           variables.css          # Variables
 |
 +---src
 |   |   app.js                         # Lógica principal, configuración y constantes
@@ -30,14 +35,6 @@ Bienvenido a la wiki!
 |   |   +---api                        # Comunicación con el servidor
 |   |   |       nombre-api.js          # Ejemplo de módulo
 |   |   peticion.ts                    # Función que se encarga de hacer las peticiones
-|   |
-|   +---assets                         # Archivos estáticos (cuando compila son procesados por Webpack)
-|   |   +---fonts                      # Fuentes
-|   |   +---img                        # Imágenes
-|   |   \---styles                     # Estilos CSS
-|   |           index.css              # Archivos principal
-|   |           fuentes.css            # Fuentes personalizadas
-|   |           variables.css          # Variables
 ```
 
 ## Recursos útiles
