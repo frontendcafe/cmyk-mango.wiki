@@ -11,20 +11,13 @@ Bienvenido a la wiki!
 |
 +---node_modules                       # Npm: Módulos de Node.js
 |
-+---public                             # Archivos estáticos (cuando compila son copiados)
++---public                             # Archivos estáticos
+|   |   index.html                     # Archivo HTML de entrada
 |
 +---src
-|   |   app.js                         # Archivo de entrada
-|   |
-|   +---components                     # Componentes
-|   |   |---formularioLogin            # Formulario de login
-|   |   |   formularioLogin.js         # Lógica del formulario de login
-|   |   |   formularioLogin.css        # Estilos del formulario de login
-|   |
-|   +---config                         # Configuración o constantes
-|   |
+|   |   app.js                         # Lógica principal, configuración y constantes
+
 |   +---pages                          # Páginas, pantallas o vistas
-|   |   |   index.js                   # Archivo barrel
 |   |   |---login                      # Página de login
 |   |   |   login.js                   # Lógica de la página de login
 |   |   |   login.css                  # Estilos de la página de login
