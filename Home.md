@@ -15,7 +15,7 @@ Bienvenido a la wiki!
 |   login.css                          # Estilos de la página de login
 |   registro.css                       # Estilos de la página de registro
 |
-+---public                             # Archivos estáticos
++---assets                             # Archivos estáticos
 |   |   +---img                        # Imágenes
 |
 |   .gitignore                         # Git: Archivos y directorios ignorados por Git
