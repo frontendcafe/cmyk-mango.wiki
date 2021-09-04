@@ -11,7 +11,7 @@ Bienvenido a la wiki!
 |   registro.js                        # Lógica de la página de registro
 
 +---css                                # Estilos CSS (archivos .css)
-|   index.js                           # Estilos de la app
+|   index.css                          # Estilos de la app
 |   login.css                          # Estilos de la página de login
 |   registro.css                       # Estilos de la página de registro
 |
@@ -73,10 +73,9 @@ Uso: Agregar el comentario `/*html*/` antes del string con el código HTML
 title.innerHTML = /*html*/`<h1>Titulo</h1>`
 ```
 
-[Live server](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer): iniciar un servidor de desarrollo con la capacidad de recargar la paǵinad de forma automática cuando hagas un cambio
+[Live server](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer): iniciar un servidor de desarrollo con la capacidad de recargar automáticamente la paǵina cuando hagas un cambio. No hace falta hacer un cambio e ir al navegador a recargar el archivo
 
 Uso: Click derecho sobre el archivo `public/index.html` y click en "Abrir con Live Server"
-```
 
 ## Recursos útiles
 
