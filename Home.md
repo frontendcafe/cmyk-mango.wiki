@@ -27,6 +27,15 @@ Bienvenido a la wiki!
 +---node_modules                       # Npm: Módulos de Node.js
 ```
 
+## Archivos HTML
+
+index.html: home, registrarse, iniciar sesión, mis reuniones nuevo perfil
+reuniones.html: mis reuniones
+reunion.html: detalles de reunión, votación completa
+nueva-reunion.html: nueva reunión, opciones disponibles, enviar encuesta, confirmación
+perfil.html: mi perfil
+votaciones.html: votaciones
+
 ## Recursos útiles
 
 [Diseño](https://www.figma.com/file/cv13MXRMnu8sKsXWmnvQvh/MANGO?node-id=33%3A2373)
