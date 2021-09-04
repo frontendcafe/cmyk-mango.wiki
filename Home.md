@@ -41,6 +41,27 @@ perfil.html: mi perfil
 
 votaciones.html: votaciones
 
+## Consideraciones técnicas
+
+### Convenciones de naming
+
+Usar camelCase para el nombre de las variables
+```
+let name = 'Juan';
+```
+
+Usar UPPERCASE para el nombre de las constantes
+```
+const APP_NAME = 'Mango';
+```
+
+Usar camelCase para el nombre de las funciones
+```
+function createHello(name) {
+  return `Hello ${name}`;
+}
+```
+
 ## Recursos útiles
 
 [Diseño](https://www.figma.com/file/cv13MXRMnu8sKsXWmnvQvh/MANGO?node-id=33%3A2373)
