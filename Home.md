@@ -62,6 +62,22 @@ function createHello(name) {
 }
 ```
 
+## Entorno de desarrollo
+
+### VS Code: Extensiones
+
+[es6-string-html](https://marketplace.visualstudio.com/items?itemName=Tobermory.es6-string-html): resaltado de sintaxis para el código HTML dentro de Javascript
+
+Uso: Agregar el comentario `/*html*/` antes del string con el código HTML
+```js
+title.innerHTML = /*html*/`<h1>Titulo</h1>`
+```
+
+[Live server](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer): iniciar un servidor de desarrollo con la capacidad de recargar la paǵinad de forma automática cuando hagas un cambio
+
+Uso: Click derecho sobre el archivo `public/index.html` y click en "Abrir con Live Server"
+```
+
 ## Recursos útiles
 
 [Diseño](https://www.figma.com/file/cv13MXRMnu8sKsXWmnvQvh/MANGO?node-id=33%3A2373)
